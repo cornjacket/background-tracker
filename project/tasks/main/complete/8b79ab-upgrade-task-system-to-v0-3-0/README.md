@@ -3,12 +3,12 @@
 | Field       | Value                  |
 |-------------|------------------------|
 | Task-type   | USER-TASK              |
-| Status      | in-progress             |
+| Status | complete |
 | Epic        | main               |
 | Tags        | —               |
 | Priority    | —           |
 | Created     | 2026-11-17            |
-| Completed   | —                      |
+| Completed | 2026-11-17 |
 | Next-subtask-id | 0000               |
 
 ## Goal
